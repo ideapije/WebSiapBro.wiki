@@ -31,12 +31,12 @@ for example we need to show list item in html
 
 ## Create beranda.php in folder Templates/
 
-```<h1>Hello world</h1>```
+`<h1>Hello world</h1>`
 
-```<ul>```
-	```<?php if (isset($list_item) && is_array($list_item)) {```
-		```foreach ($list_item as $key => $value) { ?>```
-			```<li><?php echo $value;?></li>```
-		```<?php }```
-	```}?>```
-```</ul>```
+`<ul>`
+	`<?php if (isset($list_item) && is_array($list_item)) {`
+		```foreach ($list_item as $key => $value) { ?>`
+			`<li><?php echo $value;?></li>`
+		`<?php }`
+	`}?>`
+`</ul>`
