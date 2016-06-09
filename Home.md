@@ -40,12 +40,15 @@ for example we need to show list item in html
 	```}?>```
 ```</ul>```
 
+
 ## edit in index.php
+
 `<?php`
 `require 'Depedencies/index.php';`
 `$Dash = new Dashboard(); `
 `$Dash->home();`
 `?>`
+
 
 ## lastly check your browser http://localhost/websiapbro _(default)_ 
 
